@@ -2,6 +2,7 @@
     {
         "key": 0,
         "title": "WhatToWatch",
+        "summary": "A group movie picker: everyone filters by genre, rating and streaming service, then votes on suggestions until there’s a pick.",
         "description": "Deciding on a movie to watch at home has always been a struggle for me. And it’s even more difficult when you’re with friends and have to all agree on a movie. To use it, one person creates a lobby and shares the join code with friends. Everyone can then specify genres, minimum ratings, and the streaming apps they have to filter movies by. Then they are taken to a new screen and given movie suggestions that match their criteria which they can vote yes or no on. Users can see which movies were voted for most to help them decide on what to watch.",
         "tools": [
             "typescript",
@@ -44,6 +45,7 @@
     {
         "key": 1,
         "title": "Davis Deals",
+        "summary": "A weekend build with my friend Jackie: a simple site showcasing local food & drink deals in Davis, California.",
         "description": "Davis Deals was a collaborative endeavor with my friend Jackie. Drawing from the lessons learned in my previous projects, I recognized the tendency to underestimate project timelines. To keep the scope manageable and deliver within a weekend timeframe, we decided to create a simple website showcasing local Food & Drink deals in Davis, California—our then place of residence.",
         "projectUrl": "https://martinpetrov1096.github.io/davis-deals/",
         "tools": [
@@ -72,6 +74,7 @@
     {
         "key": 2,
         "title": "Secret",
+        "summary": "A security class project: keeping passwords and card numbers safe even when the computer itself is compromised.",
         "description": "In my computer security class, we read one paper in particular that peaked my interest. A group of researchers had the goal of protecting secrets within a compromised computer. So a user could enter in their passwords, credit cards, or any other sensitive data without fear of a keylogger, screen reader, or any other malware from being able to intercept the data. Approaching a security problem with the mindset of everything being compromised was fascinating to me. For our final project, we decided to  approach the same problem in a different manner to remedy some of the limitations of the original paper.",
         "tools": [
             "typescript",

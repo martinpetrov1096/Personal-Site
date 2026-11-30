@@ -1,7 +1,6 @@
 import styled from "styled-components";
 import { Section, Title, mq } from "../../styles/global";
-import PortfolioHeader from "./header";
-import Timeline from "./timeline";
+import FeaturedProject from "./featuredProject";
 import SmallProject from "./smallProject";
 import portfolio from "../../config/portfolio.json";
 
@@ -11,18 +10,8 @@ const others = portfolio.filter((p) => !p.timelineItems);
 const Portfolio = ({ id }) => (
   <Section id={id}>
     <Title>Portfolio</Title>
-    {featured.map((p) => (
-      <Featured key={p.key} aria-labelledby={`project-${p.key}`}>
-        <PortfolioHeader
-          id={`project-${p.key}`}
-          title={p.title}
-          description={p.description}
-          tools={p.tools}
-          projectUrl={p.projectUrl}
-          githubUrl={p.githubUrl}
-        />
-        <Timeline title={p.title} timelineItems={p.timelineItems} />
-      </Featured>
+    {featured.map((p, i) => (
+      <FeaturedProject key={p.key} project={p} index={i} />
     ))}
 
     {others.length > 0 && (
@@ -43,14 +32,10 @@ export default Portfolio;
 ///////////////////////////// CSS /////////////////////////////////
 ///////////////////////////////////////////////////////////////////
 
-const Featured = styled.article`
-  width: 100%;
-  margin-top: clamp(3.5rem, 9vw, 7rem);
-`;
-
 const Others = styled.section`
   width: 100%;
-  margin-top: clamp(4rem, 10vw, 8rem);
+  padding-top: clamp(2.5rem, 6vw, 4rem);
+  border-top: 1px solid ${(p) => p.theme.borderColor};
 `;
 
 const OthersTitle = styled.h3`
