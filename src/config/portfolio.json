@@ -2,8 +2,8 @@
     {
         "key": 0,
         "title": "WhatToWatch",
-        "summary": "A group movie picker: everyone filters by genre, rating and streaming service, then votes on suggestions until there’s a pick.",
-        "description": "Deciding on a movie to watch at home has always been a struggle for me. And it’s even more difficult when you’re with friends and have to all agree on a movie. To use it, one person creates a lobby and shares the join code with friends. Everyone can then specify genres, minimum ratings, and the streaming apps they have to filter movies by. Then they are taken to a new screen and given movie suggestions that match their criteria which they can vote yes or no on. Users can see which movies were voted for most to help them decide on what to watch.",
+        "summary": "A group movie picker: everyone filters by genre, rating and streaming service, then votes yes or no until the group has a pick.",
+        "description": "Picking a movie at home is hard enough. Picking one with friends is worse. WhatToWatch turns it into a group vote: one person creates a lobby and shares the join code, everyone sets their genres, minimum rating and streaming services, and then you all vote yes or no on movies that match. The ones with the most votes rise to the top.",
         "tools": [
             "typescript",
             "react",
@@ -17,8 +17,8 @@
                 "key": 0,
                 "title": "Designing",
                 "description": [
-                   "Shaping the design for WhatToWatch was a process driven by my enthusiasm for creating visually interesting interfaces. Though I’m definitely not a designer, I always try to come up with a visual design that excites me, as it always motivates me to finish the project. While exploring TheMovieDb API, I stumbled upon the fact that each movie had stunning artwork assets, which would work really well with a card-style UI.",
-                   "The design also had to be mobile-friendly, as I envisioned using the app on my phone while in front of the TV. While a mobile app would have been nice, I didn’t want to waste resources on it that I didn’t have, so I settled on making it a Progressive Web App (PWA)."
+                   "I’m not a designer, but I always try to make my projects look good. It’s what keeps me motivated to finish them. While digging through TheMovieDB API, I noticed every movie comes with great poster art, which made a card-based UI the obvious choice.",
+                   "It also had to work well on a phone, since that’s what you’re holding on the couch. A native app would have been nice, but it wasn’t worth the extra time, so I built it as a Progressive Web App (PWA) instead."
                 ],
                     
                 "image": "project-images/whattowatch-1.png"
@@ -27,8 +27,8 @@
                 "key": 1,
                 "title": "Expanding Functionality",
                 "description": [
-                    "I drew inspiration from a project I developed during my Web Development course at UC Davis called Restaurant Tinder. The app would suggest nearby restaurants until all users in the same lobby all vote yes on a particular one.  However, the app had its limitations. A major drawback was the need for all users to wait until everyone had voted on a restaurant before the next option would load. This seemed inefficient and cumbersome. To address this, I opted to incorporate Redis as an in-session database. Now users could vote on movies on their own time, and see the number of votes for each one. I also added a results section where users could see the status of each movie they had already voted on.",
-                    "I also wanted to provide users with more information if they were unsure of a movie. Now, if they clicked on the card, it would display movie ratings, reviews, and the cast."
+                    "The idea came from Restaurant Tinder, a project from my web development course at UC Davis. It suggested nearby restaurants until everyone in a lobby voted yes on the same one. The catch was that nobody saw the next option until everyone had voted on the current one, which got slow fast. For WhatToWatch, I kept votes in Redis as an in-session database, so everyone votes at their own pace and can see the running tally for each movie. I also added a results page showing where every movie you’ve voted on stands.",
+                    "And if you’re on the fence about a movie, tap its card to see ratings, reviews and the cast."
                 ],
                 "image": "project-images/whattowatch-2.png"
             },
@@ -36,7 +36,7 @@
                 "key": 2,
                 "title": "Improving Usability",
                 "description": [
-                  "In the initial stages of app development, I found the first version falling short of my expectations in terms of utility. The multiplayer functionality, while well-implemented, proved less relevant for my predominantly solo use. However, the biggest issue was the sluggish user experience. Swiping on one movie at a time was just too time consuming. The solution came in the form of \"Overview Mode,\" a feature that presented all movie suggestions in a convenient grid view. Now users could glance through all movies at once, and compare them much quicker than they could before."
+                  "Once I actually started using the first version, it fell short. Multiplayer worked well, but most of the time I was picking a movie on my own. The bigger problem was speed: swiping through movies one at a time took forever. So I added Overview Mode, which lays out every suggestion in a grid so you can scan and compare them all at once."
                 ],
                 "image": "project-images/whattowatch-3.png"
             }
@@ -45,8 +45,8 @@
     {
         "key": 1,
         "title": "Davis Deals",
-        "summary": "A weekend build with my friend Jackie: a simple site showcasing local food & drink deals in Davis, California.",
-        "description": "Davis Deals was a collaborative endeavor with my friend Jackie. Drawing from the lessons learned in my previous projects, I recognized the tendency to underestimate project timelines. To keep the scope manageable and deliver within a weekend timeframe, we decided to create a simple website showcasing local Food & Drink deals in Davis, California—our then place of residence.",
+        "summary": "A weekend project with my friend Jackie: a simple site listing food and drink deals around Davis, California.",
+        "description": "Davis Deals was a weekend project with my friend Jackie. My earlier projects had taught me that I always underestimate how long things take, so we kept the scope small on purpose: a simple site listing local food and drink deals in Davis, California, where we lived at the time.",
         "projectUrl": "https://martinpetrov1096.github.io/davis-deals/",
         "tools": [
             "typescript",
@@ -57,7 +57,7 @@
                 "key": 0,
                 "title": "Designing",
                 "description": [
-                    "In the design phase, our goal was to create a visually appealing and easily navigable platform. Inspired by the simplicity of a cocktail menu, we opted for a minimalist design that prioritized readability. Every element, from the bicycle icon (a nod to Davis's bicycle-friendly reputation) to the hamburger and cocktail drink icons, was designed from scratch using Figma. We added some flair to the website by switching between a light and dark theme for the food and drink sections."
+                    "We wanted it to look good and be easy to scan, so we borrowed from cocktail menus and kept the design minimal and readable. We drew every icon from scratch in Figma, from the bicycle (Davis is famously bike-friendly) to the burger and cocktail. For a little flair, the food and drink sections switch between a light and a dark theme."
                 ],
                 "image": "project-images/davisdeals-1.png"
             },
@@ -65,7 +65,7 @@
                 "key": 1,
                 "title": "Implementation Tradeoffs",
                 "description": [
-                    "With the goal of completing this project within a weekend, we faced the decision of whether to incorporate a backend for user-generated deal postings. While the concept had its appeal, the potential complexity and hosting considerations outweighed the benefits. Our primary concern wasn't writing the backend code; rather, it was the potential challenges associated with hosting, particularly considering the intermittent nature of personal servers. To streamline the process and ensure hassle-free hosting, we opted for a static web page approach, leveraging a JSON config file to manage restaurant data. This decision paid off, as we managed to complete the entire project within 2 days."
+                    "With one weekend to work with, the big question was whether to build a backend so people could post their own deals. Writing it wasn’t the hard part; hosting it was, since a personal server isn’t something you can count on staying up. So we kept the site static, with every restaurant and deal in a JSON file. That call paid off: we finished the whole thing in two days."
                 ],
                 "image": "project-images/davisdeals-2.png"
             }
@@ -74,8 +74,8 @@
     {
         "key": 2,
         "title": "Secret",
-        "summary": "A security class project: keeping passwords and card numbers safe even when the computer itself is compromised.",
-        "description": "In my computer security class, we read one paper in particular that peaked my interest. A group of researchers had the goal of protecting secrets within a compromised computer. So a user could enter in their passwords, credit cards, or any other sensitive data without fear of a keylogger, screen reader, or any other malware from being able to intercept the data. Approaching a security problem with the mindset of everything being compromised was fascinating to me. For our final project, we decided to  approach the same problem in a different manner to remedy some of the limitations of the original paper.",
+        "summary": "A security class project: keeping passwords and card numbers safe even when the computer you’re typing on is compromised.",
+        "description": "In my computer security class, we read a paper that stuck with me. The researchers wanted to protect secrets on a computer that’s already compromised, so you could type a password or credit card number without a keylogger, screen reader or any other malware seeing it. Designing for a world where everything is already compromised fascinated me. For our final project, we took on the same problem a different way to get around some of the original paper’s limitations.",
         "tools": [
             "typescript",
             "react",
@@ -88,8 +88,8 @@
                 "key": 0,
                 "title": "Fidelius’s Approach",
                 "description": [
-                    "The following is a huge oversimplification of the original paper:  “Fidelius: Protecting User Secrets from Compromised Browsers” published in IEEE. I would strongly suggest reading it if you have any questions about the authors’ implementation, as it is fascinating and quite hard to summarize in a paragraph. However, I will still give it my best shot.",
-                    "The Fidelius team decided to rely on the hardware secure enclave inside most modern SoC’s. When a browser came across a “secure form” (indicated by a custom attribute on an html form), the keyboard would enter a “secure” mode (indicated by an led on the raspberry pi between the computer and they keyboard), and any keypresses would be encrypted and passed to the enclave. The form would then be sent out from within the enclave, keeping the secrets within it. "
+                    "What follows is a huge oversimplification of the original paper, “Fidelius: Protecting User Secrets from Compromised Browsers” (IEEE). It’s fascinating and hard to do justice in a paragraph, so I’d recommend reading it if you’re curious how the authors pulled it off. Still, here’s my best shot.",
+                    "Fidelius relies on the secure enclave built into most modern SoCs. When the browser finds a “secure form” (an HTML form marked with a custom attribute), the keyboard switches into a secure mode, signaled by an LED on a Raspberry Pi that sits between the keyboard and the computer. From then on, every keypress is encrypted and passed straight to the enclave, and the form is submitted from inside the enclave, so the secrets never leave it."
                 ],
                 "image": "project-images/secret-1.gif"
             },
@@ -97,10 +97,10 @@
                 "key": 1,
                 "title": "Our Architecture",
                 "description": [
-                    "Our approach was based on a simple concept: It’s impossible to steal user secrets if they were never on the compromised system itself. Obviously we would still need something that we could trust is secure, and we chose an external Raspberry Pi rather than the enclave within the compromised system. The Pi would be set up as a man in the middle proxy, so all requests from the compromised computer would be routed through it. Let’s say a user is trying to login to a website on the compromised computer. Rather than entering in their username and password in the login screen, our browser extension would generate a token for each. After the user clicks “login”, the Pi would parse through all network requests made and search for the token, and replace it with the proper credentials. This had 3 distinct advantages compared to Fidelius:",
-                    "1. The compromised system wasn’t vulnerable to man in the middle attacks, since we still had the network proxy that we could trust had valid root certificates",
-                    "2. Because we were handling the token switching on a packet level, there didn’t have to be any changes made to existing websites to work with our implementation today.",
-                    "3. The compromised device didn’t need to support a secure enclave"
+                    "Our idea was simple: you can’t steal secrets from a computer they never touch. We still needed something we could trust, so instead of an enclave inside the compromised machine, we used an external Raspberry Pi set up as a man-in-the-middle proxy, with all of the computer’s traffic routed through it. Say you’re logging in to a website. Instead of typing your real username and password, our browser extension fills in a placeholder token for each. When you click “Log in”, the Pi scans the outgoing requests, finds the tokens and swaps in your real credentials. This gave us three advantages over Fidelius:",
+                    "1. The compromised computer wasn’t exposed to man-in-the-middle attacks, because all of its traffic went through a proxy we trusted, with valid root certificates.",
+                    "2. Because the token swap happens at the packet level, it works with existing websites as they are today, no changes needed.",
+                    "3. The compromised computer doesn’t need a secure enclave at all."
                 ],
                 "image": "project-images/secret-2.png"
             }
@@ -109,7 +109,7 @@
     {
         "key": 3,
         "title": "Portfolio Website",
-        "description": "You’re currently looking at it. I really wanted to create a portfolio that was unique, and that makes me stand out. I’m currently on the 3rd major revision to it, and I’m sure I’ll keep finding more ways to improve over time. ",
+        "description": "You’re looking at it. I wanted a portfolio that feels like mine instead of a template, so I keep coming back to it. This is its latest major revision, and it won’t be the last.",
         "tools": [
             "typescript",
             "react"
@@ -119,7 +119,7 @@
     {
         "key": 4,
         "title": "Restaurant Tinder",
-        "description": "This was my final project for my web development class. As mentioned previously, it was the inspiration for WhatToWatch, and you can notice a lot of similarities between the two. We wrote the backend in NodeJs, and the frontend in VueJs.",
+        "description": "My final project for my web development class at UC Davis, and the inspiration for WhatToWatch. Friends swipe through nearby restaurants until everyone agrees on one. We built the backend in Node.js and the frontend in Vue.js.",
         "tools": [
             "javascript",
             "vuejs"
@@ -129,7 +129,7 @@
     {
         "key": 5,
         "title": "AI API",
-        "description": "A website that would allow developers to integrate any tensorflow ml model into their workflow through simple API requests. The website would let users use any models uploaded by other users, and let them upload their own. Then they could use the model by making an API request, rather than to have to figure out how to host the model themselves.",
+        "description": "A site for using TensorFlow models through simple API calls. Upload your own model or use one someone else shared, then call it with a request instead of figuring out how to host it yourself.",
         "tools": [
             "javascript",
             "vuejs"
@@ -139,7 +139,7 @@
     {
         "key": 6,
         "title": "Chegg Scraper",
-        "description": "A website I created in college that pulled study information from a popular website that could get around IP restrictions",
+        "description": "A college side project: a site that pulled study material from a popular homework-help site, working around its IP-based restrictions.",
         "tools": [
             "javascript",
             "vuejs"
@@ -149,7 +149,7 @@
     {
         "key": 7,
         "title": "Home Server",
-        "description": "For the past 8 years, I’ve always had a personal server that I maintain in my home. Currently I’m using FreeNas, though in the past I’ve used unRaid and Ubuntu Server. It hosts all my projects that require a backend, along with a personal cloud solution.",
+        "description": "I’ve run a server at home for years. It’s been through unRAID, Ubuntu Server and FreeNAS, and it hosts every project of mine that needs a backend, plus my own personal cloud.",
         "tools": [
           
          ],

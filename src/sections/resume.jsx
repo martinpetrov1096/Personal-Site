@@ -29,7 +29,7 @@ const Resume = ({ id }) => {
         </Preview>
         <TextCol>
           <Title as="h2">Busy?</Title>
-          <Subtitle>Here's the summarized version.</Subtitle>
+          <Subtitle>Here’s the one-page version.</Subtitle>
           <DownloadButton as="a" href={RESUME_PDF} download="martin-petrov-resume.pdf">
             <FaDownload aria-hidden="true" /> Download PDF
           </DownloadButton>

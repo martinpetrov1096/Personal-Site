@@ -24,17 +24,16 @@ const About = ({ id }) => (
         </Links>
       </ProfileCol>
       <TextCol>
-        <Greeting>Hi, I'm Martin</Greeting>
+        <Greeting>Hi, I’m Martin</Greeting>
         <Lead>
-          I graduated from UC Davis in Fall 2020. Since then I've been working as a{" "}
-          <em>Fullstack Software Engineer</em>. Despite working full time, I still love working on
-          projects and learning new skills in my spare time. If I’m not coding you can find me
-          weightlifting, working on my cars, or watching movies.
+          I studied computer science at UC Davis and have been working as a{" "}
+          <em>full-stack software engineer</em> since graduating in 2020. Outside of work, I still
+          build side projects and pick up new skills whenever I can.
         </Lead>
         <Lead>
-          Keep scrolling to learn a little bit about my most recent projects and my contact
-          information.
+          When I’m not coding, I’m usually lifting, working on my cars or watching movies.
         </Lead>
+        <Lead>Keep scrolling for a few recent projects and how to reach me.</Lead>
       </TextCol>
     </Layout>
   </Section>

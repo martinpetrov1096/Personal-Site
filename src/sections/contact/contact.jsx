@@ -6,7 +6,7 @@ import ContactForm from "./contact-form";
 const Contact = ({ id }) => (
   <Section id={id}>
     <Title>Contact</Title>
-    <Subtitle>Shoot me an email, give me a call, or fill out the form below.</Subtitle>
+    <Subtitle>Email me, give me a call, or leave a note below.</Subtitle>
     <Content>
       <ContactInfo />
       <ContactForm />

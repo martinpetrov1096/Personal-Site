@@ -105,7 +105,7 @@ const ContactForm = () => {
 
         {status === "error" && (
           <Error role="alert">
-            Something went wrong sending your message. Please try again, or email me directly at{" "}
+            That didn’t send. Try again, or email me directly at{" "}
             <a href={`mailto:${contact.email}`}>{contact.email}</a>.
           </Error>
         )}
