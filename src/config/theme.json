@@ -1,17 +1,27 @@
 {
    "name": "light",
    "bgColor": "#FFFFF9",
-   "contentBgColor": "#FFFFF9",
-   "color": "#000000",
+   "surfaceColor": "#FFFFFF",
+   "color": "#111111",
+   "mutedColor": "#5B5B55",
+   "borderColor": "#E4E4D9",
    "accentColor": "#376283",
+   "accentHoverColor": "#2A4D68",
+   "errorColor": "#B3261E",
    "boxShadowSmall": "5px 5px 10px #b3b3b0, -5px -5px 10px #ffffff",
    "boxShadowBig": "10px 10px 20px #b3b3b0, -10px -10px 20px #ffffff",
-   "boxShadowInset": "inset 2px 2px 4px #b3b3b0, inset -2px -2px 4px #ffffff",
-   "boxShadowInsetAccent": "inset 2px 2px 4px #28475e, inset -2px -2px 4px #467da8 !important",
-   "transition": "all .5s ease-out",
-   "fontPrimary": "'Playfair Display', serif",
-   "fontSecondary": "'Oswald', sans-serif;",
-   "titleFont": "'Playfair Display', serif",
-   "subtitleFont": "'Playfair Display', serif",
-   "paragraphFont": "'Playfair Display', serif"
+   "boxShadowSoft": "0 1px 2px rgba(17, 17, 17, 0.04), 0 8px 24px rgba(17, 17, 17, 0.08)",
+   "headingFont": "'Playfair Display', Georgia, 'Times New Roman', serif",
+   "bodyFont": "'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+   "fontSize": {
+      "display": "clamp(3rem, 12vw, 9.5rem)",
+      "h1": "clamp(2.75rem, 9vw, 6.5rem)",
+      "h2": "clamp(2.25rem, 6.5vw, 4.5rem)",
+      "h3": "clamp(1.5rem, 3.5vw, 2.25rem)",
+      "lead": "clamp(1.0625rem, 1.6vw, 1.3125rem)",
+      "body": "clamp(1rem, 1.2vw, 1.0625rem)",
+      "small": "0.875rem"
+   },
+   "sectionSpacing": "clamp(4.5rem, 12vw, 10rem)",
+   "radius": "12px"
 }

@@ -1,14 +1,78 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
-@import url('https://cdn.jsdelivr.net/gh/devicons/devicon@v2.9.0/devicon.min.css');
-@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
 /*
- * Hide overflow so that the css transitions when
- * changing themes don't create a scrollbar
+ * Global, non-component styles. Component styles live next to each
+ * component as styled-components.
  */
-body, html {
+html {
+   scroll-behavior: smooth;
+   /* Keep anchored sections clear of the fixed nav bar */
+   scroll-padding-top: 72px;
+   -webkit-text-size-adjust: 100%;
+   text-size-adjust: 100%;
+}
+
+/*
+ * Animated elements start off-screen: the tilted resume to the left, and
+ * the contact notecard below the page. Clip <body> on both axes so those
+ * offsets never add scrollable space (sideways scrolling, or a blank gap
+ * after the footer). Giving <html> its own overflow stops the body's value
+ * from propagating to the viewport, which would otherwise disable scrolling.
+ */
+html {
    overflow-x: hidden;
+}
+
+body {
+   background: #FFFFF9;
+   color: #111111;
+   font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+   -webkit-font-smoothing: antialiased;
+   -moz-osx-font-smoothing: grayscale;
+   overflow: hidden;
+}
+@supports (overflow: clip) {
+   body {
+      overflow: clip;
+   }
+}
+
+*, *::before, *::after {
+   box-sizing: border-box;
+}
+
+img {
+   max-width: 100%;
+   display: block;
+}
+
+a {
+   color: inherit;
+}
+
+:focus-visible {
+   outline: 2px solid #376283;
+   outline-offset: 3px;
+   border-radius: 4px;
+}
+
+.visually-hidden {
+   position: absolute !important;
+   width: 1px;
+   height: 1px;
+   padding: 0;
+   margin: -1px;
+   overflow: hidden;
+   clip: rect(0, 0, 0, 0);
+   white-space: nowrap;
+   border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+   html {
+      scroll-behavior: auto;
+   }
+   *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+   }
 }
